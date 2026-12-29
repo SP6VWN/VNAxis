@@ -24,6 +24,26 @@ Oprogramowanie bazuje na otwartym projekcie NanoVNA-DipStick, łącząc klasyczn
 
 ## Specyfikacja techniczna
 
+
+## Interfejs użytkownika – zapowiedź wersji rozwojowej
+
+Ekrany wygenerowane przez środowisko testowe interfejsu firmware z wykorzystaniem symulowanych danych pomiarowych. Nie przedstawiają wyników rzeczywistych pomiarów.
+
+| DARK | LIGHT | BLUE |
+|---|---|---|
+| ![Menu główne – DARK](screenshots/pl/main-menu-dark.png) | ![Menu główne – LIGHT](screenshots/pl/main-menu-light.png) | ![Menu główne – BLUE](screenshots/pl/main-menu-blue.png) |
+| Menu główne | Menu główne | Menu główne |
+| ![Ustawienia – DARK](screenshots/pl/settings-dark.png) | ![Ustawienia – LIGHT](screenshots/pl/settings-light.png) | ![Ustawienia – BLUE](screenshots/pl/settings-blue.png) |
+| Ustawienia | Ustawienia | Ustawienia |
+| ![Amplituda S21 – DARK](screenshots/pl/s21-magnitude-dark.png) | ![Amplituda S21 – LIGHT](screenshots/pl/s21-magnitude-light.png) | ![Amplituda S21 – BLUE](screenshots/pl/s21-magnitude-blue.png) |
+| Amplituda S21 | Amplituda S21 | Amplituda S21 |
+| ![Faza S21 – DARK](screenshots/pl/s21-phase-dark.png) | ![Faza S21 – LIGHT](screenshots/pl/s21-phase-light.png) | ![Faza S21 – BLUE](screenshots/pl/s21-phase-blue.png) |
+| Faza S21 | Faza S21 | Faza S21 |
+| ![Test filtra – DARK](screenshots/pl/filter-check-dark.png) | ![Test filtra – LIGHT](screenshots/pl/filter-check-light.png) | ![Test filtra – BLUE](screenshots/pl/filter-check-blue.png) |
+| Test filtra (S11 + S21) | Test filtra (S11 + S21) | Test filtra (S11 + S21) |
+| ![Test dławika – DARK](screenshots/pl/choke-check-dark.png) | ![Test dławika – LIGHT](screenshots/pl/choke-check-light.png) | ![Test dławika – BLUE](screenshots/pl/choke-check-blue.png) |
+| Test dławika | Test dławika | Test dławika |
+
 | Parametr | Nadchodząca wersja BETA |
 |---|---|
 | Obsługiwany sprzęt | DeepVNA 101 HW 3.2 |
