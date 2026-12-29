@@ -24,6 +24,27 @@ Based on the open-source NanoVNA-DipStick project, SP6VWN VNA combines conventio
 
 ## Technical specifications
 
+
+## User interface – development preview
+
+Screens rendered by the firmware UI test harness using simulated measurement data, not physical measurements.
+
+| DARK | LIGHT | BLUE |
+|---|---|---|
+| ![Main menu – DARK](screenshots/en/main-menu-dark.png) | ![Main menu – LIGHT](screenshots/en/main-menu-light.png) | ![Main menu – BLUE](screenshots/en/main-menu-blue.png) |
+| Main menu | Main menu | Main menu |
+| ![Settings – DARK](screenshots/en/settings-dark.png) | ![Settings – LIGHT](screenshots/en/settings-light.png) | ![Settings – BLUE](screenshots/en/settings-blue.png) |
+| Settings | Settings | Settings |
+| ![S21 magnitude – DARK](screenshots/en/s21-magnitude-dark.png) | ![S21 magnitude – LIGHT](screenshots/en/s21-magnitude-light.png) | ![S21 magnitude – BLUE](screenshots/en/s21-magnitude-blue.png) |
+| S21 magnitude | S21 magnitude | S21 magnitude |
+| ![S21 phase – DARK](screenshots/en/s21-phase-dark.png) | ![S21 phase – LIGHT](screenshots/en/s21-phase-light.png) | ![S21 phase – BLUE](screenshots/en/s21-phase-blue.png) |
+| S21 phase | S21 phase | S21 phase |
+| ![Filter Check – DARK](screenshots/en/filter-check-dark.png) | ![Filter Check – LIGHT](screenshots/en/filter-check-light.png) | ![Filter Check – BLUE](screenshots/en/filter-check-blue.png) |
+| Filter Check (S11 + S21) | Filter Check (S11 + S21) | Filter Check (S11 + S21) |
+| ![Choke Check – DARK](screenshots/en/choke-check-dark.png) | ![Choke Check – LIGHT](screenshots/en/choke-check-light.png) | ![Choke Check – BLUE](screenshots/en/choke-check-blue.png) |
+| Choke Check | Choke Check | Choke Check |
+
+
 | Parameter | Upcoming BETA |
 |---|---|
 | Supported hardware | DeepVNA 101 HW 3.2 |
