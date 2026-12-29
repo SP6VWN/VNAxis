@@ -1,0 +1,175 @@
+
+name: "Measurement Report / Raport pomiarowy"
+description: "Share measurement results / Udostępnij wyniki pomiarów"
+title: "[MEASUREMENT] "
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to SP6VWN VNA development.
+        Dziękujemy za udział w rozwoju SP6VWN VNA.
+
+        Reports in English and Polish are welcome.
+        Raporty można przygotować po angielsku lub po polsku.
+
+        Please provide actual measurement results.
+        Prosimy o podawanie rzeczywistych wyników pomiarów.
+
+  - type: input
+    id: firmware
+    attributes:
+      label: "Firmware version / Wersja firmware"
+      description: "Exact version shown in About / Dokładna wersja z ekranu O programie"
+    validations:
+      required: true
+
+  - type: input
+    id: hardware
+    attributes:
+      label: "Hardware version / Wersja sprzętowa"
+      placeholder: "DeepVNA 101 HW 3.2"
+    validations:
+      required: true
+
+  - type: input
+    id: bootloader
+    attributes:
+      label: "Bootloader version / Wersja bootloadera"
+      placeholder: "1.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: measurement
+    attributes:
+      label: "Measurement type / Rodzaj pomiaru"
+      options:
+        - "S11"
+        - "S21"
+        - "S11 + S21"
+        - "Antenna Check / Test anteny"
+        - "Antenna Tuning / Strojenie anteny"
+        - "Coax Test / Parametry kabla"
+        - "Cable Check / Test kabla"
+        - "Filter Check / Test filtra"
+        - "Choke Check / Test dławika"
+        - "Ferrite Core AL / Test rdzeni ferrytowych"
+        - "Other / Inny"
+    validations:
+      required: true
+
+  - type: input
+    id: frequency
+    attributes:
+      label: "Frequency range / Zakres częstotliwości"
+      placeholder: "140 MHz - 460 MHz"
+    validations:
+      required: true
+
+  - type: input
+    id: points
+    attributes:
+      label: "Sweep points / Liczba punktów pomiarowych"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: calibration
+    attributes:
+      label: "Calibration type / Rodzaj kalibracji"
+      multiple: true
+      options:
+        - "OSL (OPEN, SHORT, LOAD)"
+        - "THRU"
+        - "ISOLN"
+        - "LW"
+        - "Other / Inna"
+        - "None / Brak"
+        - "Unknown / Nieznana"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: calibration_status
+    attributes:
+      label: "Calibration status / Stan kalibracji"
+      options:
+        - "Unknown / Nieznany"
+        - "CAL. OK / KAL. OK"
+        - "CAL. UNCERTAIN / KAL. NIEPEWNA"
+        - "NO CAL / BRAK KAL."
+        - "Not applicable / Nie dotyczy"
+    validations:
+      required: true
+
+  - type: textarea
+    id: setup
+    attributes:
+      label: "Measurement setup / Stanowisko pomiarowe"
+      description: |
+        Describe the device under test, cables, adapters,
+        calibration standards and measurement conditions.
+        Opisz badany obiekt, kable, adaptery,
+        wzorce kalibracyjne i warunki pomiaru.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: "Reference equipment / Przyrządy referencyjne"
+      description: |
+        Reference instruments or known component values.
+        Przyrządy porównawcze lub znane wartości elementów.
+    validations:
+      required: false
+
+  - type: textarea
+    id: results
+    attributes:
+      label: "Measurement results / Wyniki pomiarów"
+      description: |
+        Include measured values, units and relevant frequencies.
+        Podaj zmierzone wartości, jednostki i częstotliwości.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: repeatability
+    attributes:
+      label: "Repeatability / Powtarzalność pomiarów"
+      options:
+        - "Not tested / Nie sprawdzono"
+        - "Good / Dobra"
+        - "Variable / Zmienna"
+        - "Poor / Słaba"
+    validations:
+      required: true
+
+  - type: textarea
+    id: comparison
+    attributes:
+      label: "Comparison and observations / Porównanie i obserwacje"
+      description: |
+        Differences from reference values or other firmware.
+        Różnice względem wartości referencyjnych lub innych wersji firmware.
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "Screenshots and measurement files / Zrzuty ekranów i pliki pomiarowe"
+      description: |
+        Attach screenshots, photos, CSV or Touchstone files.
+        Dołącz zrzuty ekranów, zdjęcia, pliki CSV lub Touchstone.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional information / Dodatkowe informacje"
+    validations:
+      required: false
