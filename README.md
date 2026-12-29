@@ -10,7 +10,7 @@
 ![License](https://img.shields.io/badge/License-GPL%20v3-blue)
 ![Status](https://img.shields.io/badge/Status-BETA%20in%20preparation-orange)
 
-[Official website](https://sp6vwn.pages.dev/)
+[Wersja polska](README_PL.md) | [Official website](https://sp6vwn.pages.dev/)
 
 ---
 
