@@ -1,7 +1,10 @@
 
+
 name: "Measurement Report / Raport pomiarowy"
 description: "Share measurement results / Udostępnij wyniki pomiarów"
 title: "[MEASUREMENT] "
+labels: ["measurement"]
+
 
 body:
   - type: markdown
