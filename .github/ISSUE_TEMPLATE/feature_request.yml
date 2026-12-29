@@ -1,0 +1,104 @@
+
+name: "Feature Request / Propozycja nowej funkcji"
+description: "Suggest an improvement / Zaproponuj ulepszenie"
+title: "[FEATURE] "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help us improve SP6VWN VNA.
+        Pomóż nam rozwijać SP6VWN VNA.
+
+        Suggestions in English and Polish are welcome.
+        Zachęcamy do zgłaszania propozycji po angielsku i po polsku.
+
+  - type: input
+    id: firmware
+    attributes:
+      label: "Firmware version / Wersja firmware"
+      description: "Currently installed version, if applicable / Aktualnie zainstalowana wersja, jeśli dotyczy"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Feature category / Kategoria funkcji"
+      options:
+        - "Other or unspecified / Inna lub nieokreślona"
+        - "RF measurements / Pomiary RF"
+        - "Calibration / Kalibracja"
+        - "Advanced measurement tools / Zaawansowane narzędzia pomiarowe"
+        - "User interface / Interfejs użytkownika"
+        - "Display and graphics / Wyświetlacz i grafika"
+        - "Performance / Wydajność"
+        - "USB communication / Komunikacja USB"
+        - "Data storage and export / Zapis i eksport danych"
+        - "Language and translations / Język i tłumaczenia"
+        - "Documentation / Dokumentacja"
+    validations:
+      required: true
+
+  - type: input
+    id: feature
+    attributes:
+      label: "Feature name / Nazwa proponowanej funkcji"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Feature description / Opis funkcjonalności"
+      description: |
+        Describe the proposed feature or improvement.
+        Opisz proponowaną funkcję lub ulepszenie.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: "Purpose and practical application / Cel i praktyczne zastosowanie"
+      description: |
+        Explain how this feature would be useful.
+        Wyjaśnij, do czego przydałaby się ta funkcja.
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: "Suggested implementation / Proponowany sposób działania"
+      description: |
+        Describe how the feature could work, if you have an idea.
+        Opisz, jak funkcja mogłaby działać, jeśli masz taki pomysł.
+    validations:
+      required: false
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: "Examples and references / Przykłady i materiały referencyjne"
+      description: |
+        Add screenshots, drawings, links or examples from other devices.
+        Dodaj zrzuty ekranów, rysunki, odnośniki lub przykłady z innych urządzeń.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional information / Dodatkowe informacje"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Confirmation / Potwierdzenie"
+      options:
+        - label: "I have checked existing issues / Sprawdziłem istniejące zgłoszenia"
+          required: true
