@@ -1,0 +1,139 @@
+
+name: "Bug Report / Zgłoszenie błędu"
+description: "Report a firmware issue / Zgłoś błąd oprogramowania"
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve SP6VWN VNA.
+        Dziękujemy za pomoc w rozwoju SP6VWN VNA.
+
+        You may submit your report in English or Polish.
+        Zgłoszenie można przygotować po angielsku lub po polsku.
+
+  - type: input
+    id: firmware
+    attributes:
+      label: "Firmware version / Wersja firmware"
+      description: "Exact version shown in About / Dokładna wersja z ekranu O programie"
+    validations:
+      required: true
+
+  - type: input
+    id: hardware
+    attributes:
+      label: "Hardware version / Wersja sprzętowa"
+      placeholder: "DeepVNA 101 HW 3.2"
+    validations:
+      required: true
+
+  - type: input
+    id: bootloader
+    attributes:
+      label: "Bootloader version / Wersja bootloadera"
+      placeholder: "1.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: function
+    attributes:
+      label: "Affected function / Funkcja, której dotyczy błąd"
+      options:
+        - "S11"
+        - "S21"
+        - "S11 + S21"
+        - "Calibration / Kalibracja"
+        - "Antenna Check / Test anteny"
+        - "Antenna Tuning / Strojenie anteny"
+        - "Coax Test / Parametry kabla"
+        - "Cable Check / Test kabla"
+        - "Filter Check / Test filtra"
+        - "Choke Check / Test dławika"
+        - "Ferrite Core AL / Test rdzeni ferrytowych"
+        - "Display / Wyświetlacz"
+        - "Touchscreen / Ekran dotykowy"
+        - "Encoder / Enkoder"
+        - "USB communication / Komunikacja USB"
+        - "Settings / Ustawienia"
+        - "Other / Inna"
+    validations:
+      required: true
+
+  - type: textarea
+    id: conditions
+    attributes:
+      label: "Measurement conditions / Warunki pomiaru"
+      description: |
+        Frequency range, sweep points, calibration,
+        connected devices and relevant settings.
+        Zakres częstotliwości, liczba punktów, kalibracja,
+        podłączone urządzenia i istotne ustawienia.
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Kroki odtworzenia błędu"
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior / Oczekiwane działanie"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior / Rzeczywiste działanie"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: reproducibility
+    attributes:
+      label: "Reproducibility / Powtarzalność błędu"
+      options:
+        - "Always / Zawsze"
+        - "Frequently / Często"
+        - "Occasionally / Sporadycznie"
+        - "Only once / Tylko raz"
+        - "Unknown / Nieznana"
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "Screenshots and attachments / Zrzuty ekranów i załączniki"
+      description: |
+        Attach screenshots, photos, logs or measurement files.
+        Dołącz zrzuty ekranów, zdjęcia, logi lub pliki pomiarowe.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional information / Dodatkowe informacje"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Confirmation / Potwierdzenie"
+      options:
+        - label: "I have checked existing issues / Sprawdziłem istniejące zgłoszenia"
+          required: true
