@@ -164,7 +164,8 @@ Original copyright notices, author acknowledgements and applicable license terms
 
 **SP6VWN – Ham Radio Projects**
 
-https://sp6vwn.pages.dev/
+
+[Wersja polska](README_PL.md) | [Official website](https://sp6vwn.pages.dev/)
 
 Visit the website for project information, firmware updates, screenshots and other amateur radio projects.
 
