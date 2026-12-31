@@ -10,8 +10,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for contributing to SP6VWN VNA development.
-        Dziękujemy za udział w rozwoju SP6VWN VNA.
+        Thank you for contributing to VNAxis development.
+        Dziękujemy za udział w rozwoju VNAxis.
 
         Reports in English and Polish are welcome.
         Raporty można przygotować po angielsku lub po polsku.
