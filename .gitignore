@@ -1,0 +1,12 @@
+NANOVNA_F_V2/build/
+__pycache__/
+*.pyc
+*.elf
+*.map
+*.o
+*.su
+*.bin
+*.CAL
+*.cal
+CAL/
+.DS_Store

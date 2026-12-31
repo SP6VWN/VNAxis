@@ -1,197 +1,61 @@
+# VNAxis by SP6VWN
 
-# SP6VWN VNA
+Alternative firmware for DeepVNA 101 HW 3.2
 
-### Alternative firmware for DeepVNA 101 HW 3.2
+**Precision · Reliability · Simplicity**
 
-**Developed by SP6VWN · Poland**
+![Version](https://img.shields.io/badge/Version-V0.1.0--beta.1-blue) ![Status](https://img.shields.io/badge/Status-PUBLIC%20BETA-orange) ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue)
 
-![Hardware](https://img.shields.io/badge/Hardware-DeepVNA%20101%20HW%203.2-blue)
-![Frequency](https://img.shields.io/badge/Frequency-50%20kHz–1500%20MHz-blue)
-![License](https://img.shields.io/badge/License-GPL%20v3-blue)
-![Status](https://img.shields.io/badge/Status-BETA%20in%20preparation-orange)
+[Wersja polska](README_PL.md) | [Website / WWW](https://sp6vwn.pages.dev/en/projects/sp6vwn-vna/)
 
-[Wersja polska](README_PL.md) | [Official website](https://sp6vwn.pages.dev/)
+**Full-range S11 and S21 operation from 50 kHz to 1500 MHz, including S21 above 900 MHz.**
 
----
+First public beta. Operating range is not an accuracy guarantee; independent metrological qualification and the S21 control check of this release remain unconfirmed.
 
-## About the project
+## Downloads and documentation
 
-SP6VWN VNA is an independent alternative firmware project for the DeepVNA 101 HW 3.2 vector network analyzer.
+- [GitHub Releases](https://github.com/SP6VWN/SP6VWN-DeepVNA-101/releases)
+- [Instrukcja PL (PDF)](docs/pl/user-manual.pdf) · [User manual EN (PDF)](docs/en/user-manual.pdf)
+- [Instalacja PL](docs/pl/installation.md) · [Installation EN](docs/en/installation.md)
+- [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md) · [Test report](TEST_REPORT.md)
+- [Issues](https://github.com/SP6VWN/SP6VWN-DeepVNA-101/issues/new/choose)
 
-The project focuses on extending the measurement capabilities of the instrument while improving usability, measurement reliability and everyday operation in amateur radio and RF electronics workshops.
+## Specifications and features
 
-Based on the open-source NanoVNA-DipStick project, SP6VWN VNA combines conventional vector network analysis with dedicated measurement tools, an enhanced user interface and improved calibration management.
+| Parameter | Value |
+|---|---|
+| Hardware | DeepVNA 101 HW 3.2 |
+| Bootloader | 1.1.0 |
+| RF | 50 kHz–1500 MHz |
+| Sweep | 101 / 201 / 301 |
+| S11 / S21 | SWR, Smith, R+jX / LOGMAG, phase |
+| UI | EN / PL; DARK / LIGHT / BLUE |
 
-## Technical specifications
+Antenna Check, tuning, cable measurements, Filter Check, Choke Check and ferrite measurements (L, AL, Q). S11 OSL and independent S21 THRU with optional ISOLIN calibration.
 
+## Interface – previews
 
-## User interface – development preview
-
-Screens rendered by the firmware UI test harness using simulated measurement data, not physical measurements.
+Rendered previews with simulated data, not physical measurements.
 
 | DARK | LIGHT | BLUE |
 |---|---|---|
-| ![Main menu – DARK](screenshots/en/main-menu-dark.png) | ![Main menu – LIGHT](screenshots/en/main-menu-light.png) | ![Main menu – BLUE](screenshots/en/main-menu-blue.png) |
-| Main menu | Main menu | Main menu |
-| ![Settings – DARK](screenshots/en/settings-dark.png) | ![Settings – LIGHT](screenshots/en/settings-light.png) | ![Settings – BLUE](screenshots/en/settings-blue.png) |
-| Settings | Settings | Settings |
-| ![S21 magnitude – DARK](screenshots/en/s21-magnitude-dark.png) | ![S21 magnitude – LIGHT](screenshots/en/s21-magnitude-light.png) | ![S21 magnitude – BLUE](screenshots/en/s21-magnitude-blue.png) |
-| S21 magnitude | S21 magnitude | S21 magnitude |
-| ![S21 phase – DARK](screenshots/en/s21-phase-dark.png) | ![S21 phase – LIGHT](screenshots/en/s21-phase-light.png) | ![S21 phase – BLUE](screenshots/en/s21-phase-blue.png) |
-| S21 phase | S21 phase | S21 phase |
-| ![Filter Check – DARK](screenshots/en/filter-check-dark.png) | ![Filter Check – LIGHT](screenshots/en/filter-check-light.png) | ![Filter Check – BLUE](screenshots/en/filter-check-blue.png) |
-| Filter Check (S11 + S21) | Filter Check (S11 + S21) | Filter Check (S11 + S21) |
-| ![Choke Check – DARK](screenshots/en/choke-check-dark.png) | ![Choke Check – LIGHT](screenshots/en/choke-check-light.png) | ![Choke Check – BLUE](screenshots/en/choke-check-blue.png) |
-| Choke Check | Choke Check | Choke Check |
-
-
-| Parameter | Upcoming BETA |
-|---|---|
-| Supported hardware | DeepVNA 101 HW 3.2 |
-| Bootloader | 1.1.0 |
-| Frequency range | 50 kHz – 1500 MHz |
-| Measurement points | Up to 301 |
-| Reflection measurements | S11 |
-| Transmission measurements | S21 |
-| Combined measurement mode | S11 + S21 |
-| Display | 4.3-inch touchscreen |
-| Controls | Touchscreen and rotary encoder |
-| Languages | English and Polish |
-| Color themes | DARK, LIGHT and BLUE |
-
-## Measurement capabilities
-
-### Reflection measurements — S11
-
-- Antenna analysis and tuning
-- Standing wave ratio (SWR)
-- Return loss
-- Complex impedance
-- Resistance and reactance
-- Smith chart
-- Resonance analysis
-
-### Transmission measurements — S21
-
-- Transmission magnitude
-- Transmission phase
-- Insertion loss
-- Frequency response of RF circuits
-- Filter and attenuator characterization
-
-### Combined measurements — S11 + S21
-
-Combined reflection and transmission measurements provide a more comprehensive view of the RF device under test, including input matching and transmission characteristics.
-
-### Advanced measurement tools
-
-Dedicated measurement functions are being developed and refined for practical RF applications, including:
-
-- Antenna testing
-- Antenna tuning
-- Coaxial cable characterization
-- Cable testing
-- Ferrite core AL measurements
-- Transmission-based RF measurements
-
-The advanced measurement tools are designed to simplify common laboratory and amateur radio measurements without requiring extensive manual calculations.
-
-## User interface
-
-The firmware offers three selectable color themes:
-
-- **DARK** — dark interface for low-light environments.
-- **LIGHT** — bright interface for well-lit environments.
-- **BLUE** — blue-based interface for everyday operation.
-
-Both English and Polish user interfaces are supported.
-
-## Calibration
-
-The upcoming BETA includes improved calibration management for reflection, transmission and combined measurement modes.
-
-Particular attention is given to measurement repeatability, calibration validity and reliable operation across the supported frequency range.
-
-## Development priorities
-
-- Measurement accuracy and repeatability
-- Reliable calibration
-- Efficient use of hardware resources
-- Fast and responsive operation
-- Clear and intuitive user interface
-- Practical advanced measurement functions
-- Compatibility with DeepVNA 101 HW 3.2
-
-## Firmware releases
-
-The first public BETA release is currently under preparation.
-
-The upcoming release will introduce S21 transmission measurements, combined S11+S21 operation and an increased number of measurement points from 201 to 301.
-
-Firmware binaries, corresponding source code, release notes and installation instructions will be provided through GitHub Releases.
-
-An earlier experimental firmware version is available on the official SP6VWN website.
-
-## Hardware compatibility
-
-This firmware is being developed specifically for:
-
-- **DeepVNA 101**
-- **Hardware revision 3.2**
-- **Bootloader version 1.1.0**
-
-Compatibility with other hardware revisions or NanoVNA models has not been established.
+| ![main-menu dark](screenshots/en/main-menu-dark.png) | ![main-menu light](screenshots/en/main-menu-light.png) | ![main-menu blue](screenshots/en/main-menu-blue.png) |
+| ![settings dark](screenshots/en/settings-dark.png) | ![settings light](screenshots/en/settings-light.png) | ![settings blue](screenshots/en/settings-blue.png) |
+| ![s21-magnitude dark](screenshots/en/s21-magnitude-dark.png) | ![s21-magnitude light](screenshots/en/s21-magnitude-light.png) | ![s21-magnitude blue](screenshots/en/s21-magnitude-blue.png) |
+| ![s21-phase dark](screenshots/en/s21-phase-dark.png) | ![s21-phase light](screenshots/en/s21-phase-light.png) | ![s21-phase blue](screenshots/en/s21-phase-blue.png) |
+| ![filter-check dark](screenshots/en/filter-check-dark.png) | ![filter-check light](screenshots/en/filter-check-light.png) | ![filter-check blue](screenshots/en/filter-check-blue.png) |
+| ![choke-check dark](screenshots/en/choke-check-dark.png) | ![choke-check light](screenshots/en/choke-check-light.png) | ![choke-check blue](screenshots/en/choke-check-blue.png) |
 
 ## Installation and safety
 
-Before installing alternative firmware:
+HW 3.2 / BL1.1.0 only. Retain the manufacturer firmware and back up the device drive including CAL. Follow the installation guide. Perform new S11 calibrations and check S21 calibration against the selected grid. Never connect a powered transmitter. Beta software is not intended for critical measurements.
 
-- Verify your hardware revision and bootloader version.
-- Obtain the original manufacturer firmware.
-- Back up accessible user data and calibration files.
-- Read the installation instructions for the selected release.
-- Perform a new calibration after updating when required.
+## Source and license
 
-Experimental firmware may contain errors and should not be used for critical or safety-related measurements.
+Based on DipStick and NanoVNA-D. SP6VWN modified the upstream firmware in December 2026 (hardware, storage, calibration, S11/S21 and UI). GPL-3.0-or-later; no warranty.
 
-## Feedback and contributions
+[Build](BUILD.md) · [LICENSE](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Credits](LICENSES/UPSTREAM-CREDITS.md)
 
-Feedback from amateur radio operators, RF engineers and DeepVNA users is welcome.
-
-Once public testing begins, GitHub Issues will be used for:
-
-- Bug reports
-- Measurement results
-- Hardware compatibility reports
-- Feature suggestions
-- Technical feedback
-
-## Acknowledgements
-
-SP6VWN VNA builds upon the work of the NanoVNA and NanoVNA-DipStick open-source communities.
-
-Special thanks to the original developers and contributors whose work has made further development possible.
-
-Upstream project:
-https://github.com/HamRadioDude/NanoVNA-DipStick
-
-## License
-
-This project is developed under the GNU General Public License, version 3.
-
-Original copyright notices, author acknowledgements and applicable license terms will be preserved in the distributed source code.
-
-## Official website
-
-**SP6VWN – Ham Radio Projects**
-
-
-[Wersja polska](README_PL.md) | [Official website](https://sp6vwn.pages.dev/)
-
-Visit the website for project information, firmware updates, screenshots and other amateur radio projects.
-
----
+Upstream: https://github.com/HamRadioDude/NanoVNA-DipStick · https://github.com/DiSlord/NanoVNA-D
 
 **73! SP6VWN**
-
-Amateur Radio · RF Electronics · Hardware & Firmware Development
