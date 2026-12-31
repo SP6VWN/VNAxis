@@ -1,0 +1,57 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Znane ograniczenia / KNOWN ISSUES — VNAxis by SP6VWN</title><style>*{box-sizing:border-box}html{font-family:"DejaVu Sans",sans-serif;color:#142c3d;background:#eef2f5;font-size:15px;line-height:1.55}body{max-width:900px;margin:0 auto;background:white;padding:36px 48px}a{color:#176181}h1,h2{color:#143e55;line-height:1.2}h1{font-size:36px;margin:12px 0 20px}h2{font-size:24px;margin:0 0 18px;border-bottom:2px solid #1485a3;padding-bottom:9px}p{margin:0 0 11px}li{margin-bottom:5px}ul,ol{padding-left:22px;margin-top:8px}table{border-collapse:collapse;width:100%;margin:12px 0 14px;font-size:.92em;table-layout:auto}th{text-align:left;color:white;background:#23536a}th,td{padding:7px 9px;border-bottom:1px solid #cbd9df;vertical-align:top}tr:nth-child(even) td{background:#f0f5f7}code{font-family:monospace;font-size:.94em;overflow-wrap:anywhere;color:#22566d}figure{margin:0 0 12px 18px;float:right;width:36%;max-width:210px;break-inside:avoid}figure img{display:block;width:100%;height:auto;border:1px solid #c8d5db}figcaption{font-size:10px;color:#51616d;margin-top:5px;line-height:1.35}.chapter{display:flow-root;margin:36px 0}.brand{font-size:13px;font-weight:bold;letter-spacing:2px;color:#176181}.status{font-size:11px;color:#627480;text-transform:uppercase;letter-spacing:1px}.cover{border-top:7px solid #1485a3;padding-top:24px}.toc{columns:2;column-gap:30px;font-size:14px}.toc a{text-decoration:none}.toc li{break-inside:avoid}.note{font-size:12px;color:#51616d}footer{border-top:1px solid #cbd9df;padding-top:12px;font-size:12px;color:#51616d}.index a{display:block;padding:12px 0;border-bottom:1px solid #cbd9df} @media(max-width:600px){body{padding:20px}figure{float:none;width:65%;margin:12px auto}.toc{columns:1}h1{font-size:29px}h2{font-size:20px}table{font-size:12px}th,td{padding:5px}} @page{size:A4;margin:16mm 17mm 17mm;@top-left{content:"VNAxis by SP6VWN";font-size:8pt;color:#51616d}@top-right{content:"DeepVNA 101  /  BETA";font-size:8pt;color:#51616d}@bottom-left{content:"sp6vwn.pages.dev";font-size:8pt;color:#51616d}@bottom-right{content:counter(page) " / " counter(pages);font-size:8pt;color:#51616d}} @media print{html{background:white;font-size:11pt;line-height:1.45}body{max-width:none;padding:0}h1{font-size:29pt}h2{font-size:19pt;margin-bottom:12pt}p{margin:0 0 7pt}li{margin-bottom:3pt}table{font-size:10pt;margin:7pt 0 9pt}th,td{padding:4pt 6pt}tr{break-inside:avoid}figure{width:53mm;max-width:none;margin:0 0 7pt 11pt}figcaption{font-size:7.3pt} .landscape{float:none;width:130mm;max-width:100%;margin:12pt auto}.chapter{break-before:page;margin:0;display:block}.toc{columns:1;font-size:11pt}.toc li{margin:5pt 0}.cover{padding-top:25mm}.cover h1{margin-top:12mm}.status{font-size:9pt}footer{display:none}}</style></head><body><div class="brand">VNAxis by SP6VWN / DEEPVNA 101</div><div class="status">V0.1.0-beta.1 • PUBLIC BETA</div><h1>Znane ograniczenia / KNOWN ISSUES</h1>
+<table>
+<thead>
+<tr>
+  <th>Obszar</th>
+  <th>Ograniczenie i postępowanie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Kompatybilność</td>
+  <td>Docelowo tylko DeepVNA 101 HW 3.2 / BL1.1.0; inne wersje nie są zakwalifikowane.</td>
+</tr>
+<tr>
+  <td>Metrologia</td>
+  <td>Brak pełnego niezależnego wzorcowania S11/S21 w całym zakresie. Nie deklarujemy dokładności, dynamiki ani niepewności bez danych.</td>
+</tr>
+<tr>
+  <td>S11</td>
+  <td>Nowe profile wymagają ponownego OSL; wieloprofilowa korekcja działa tylko w Teście filtra. Inne moduły wymagają pojedynczego profilu pokrywającego pomiar.</td>
+</tr>
+<tr>
+  <td>Granice profili</td>
+  <td>Możliwe różnice na granicach niezależnych kalibracji; nie są sztucznie wygładzane. Sprawdź standardy po obu stronach granicy.</td>
+</tr>
+<tr>
+  <td>S21</td>
+  <td>Dokładne dopasowanie zakresu i liczby punktów do THRU. Przy zmianie siatki sprawdź status; duże tłumienie wymaga ostrożności.</td>
+</tr>
+<tr>
+  <td>Filtr</td>
+  <td>Klasyfikacja zależy od zakresu i próbek; niejednoznaczne przebiegi nie dają granic. Parametry przedziałów zależą od ustawienia markerów.</td>
+</tr>
+<tr>
+  <td>Dławik</td>
+  <td>Model szeregowy 50 Ω; nie jest bezpośrednim pomiarem tłumienia prądu wspólnego. Minima z próbek mogą pominąć wąskie minima między punktami.</td>
+</tr>
+<tr>
+  <td>Rdzeń</td>
+  <td>L, AL i Q zależą od częstotliwości, uzwojenia i warunków pomiaru. Pracuj poniżej rezonansu własnego.</td>
+</tr>
+<tr>
+  <td>Zapis</td>
+  <td>Kopia CAL i poprawne wysuwanie dysku są zalecane. Krzywe porównawcze mają mniej próbek niż bieżący pomiar.</td>
+</tr>
+<tr>
+  <td>Diagnostyka</td>
+  <td>Napięcia baterii i PC0 są oszacowaniami przy nominalnym odniesieniu 3,3 V; VDDA i VREFINT niedostępne. Dokładność i stabilność napięć wymagają niezależnego pomiaru.</td>
+</tr>
+<tr>
+  <td>Aktualizacja</td>
+  <td>Zachowaj oryginalny firmware; nie aktualizuj przy nierozwiązanym błędzie zapisu. Nie zmieniaj bootloadera.</td>
+</tr>
+</tbody>
+</table>
+<p>Status beta oznacza możliwość wystąpienia nieznanych błędów. Zgłaszaj je według formularza. Brak pozycji na tej liście nie stanowi gwarancji poprawności pomiaru.</p>
+<footer>VNAxis by SP6VWN · <a href="https://sp6vwn.pages.dev">sp6vwn.pages.dev</a> · <a href="https://github.com/SP6VWN/SP6VWN-DeepVNA-101">GitHub</a></footer></body></html>
