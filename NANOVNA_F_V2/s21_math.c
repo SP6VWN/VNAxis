@@ -1,3 +1,6 @@
+/* VNAxis adaptation by SP6VWN. Modification reference date: 2026-12-27.
+ * Notice added 2026-12-31; reference date is not a claim of the last edit.
+ * Existing upstream attribution and license terms remain unchanged. */
 /* SP6VWN VNA: S21 calculations. GPL-3.0-or-later. */
 #include "s21_math.h"
 #include <math.h>

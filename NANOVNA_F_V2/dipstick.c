@@ -1,3 +1,6 @@
+/* VNAxis adaptation by SP6VWN. Modification reference date: 2026-12-27.
+ * Notice added 2026-12-31; reference date is not a claim of the last edit.
+ * Existing upstream attribution and license terms remain unchanged. */
 /*
  * DipStick for the NanoVNA-F V2 (SYSJOINT, 4.3 inch, 50 kHz - 3 GHz).
  *
